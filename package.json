@@ -1,0 +1,17 @@
+{
+  "name": "auto-selenium",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "selenium-webdriver": "^4.36.0",
+    "xlsx": "^0.18.5"
+  }
+}
